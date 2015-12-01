@@ -1,0 +1,1 @@
+We're told that localizing the Skype app for MacOS is complex but achievable via [iLocalize](http://www.arizona-software.ch/ilocalize/). Again, Skype is hazy on details. If you have experience doing this and especially if you know a way of recycling the Windows .lang strings, let us know?
